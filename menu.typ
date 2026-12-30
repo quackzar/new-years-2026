@@ -46,6 +46,7 @@ serveret med
 haricots verts,
 pommes puree, og dertil
 sauce borderlaise
+_En passende rødvin_
 // _Chateau Laroque Saint Emilion Grand Cru Classé 2017_
 
 = Dessert
